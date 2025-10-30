@@ -1,0 +1,32 @@
+Build & push docker on release (#7311)
+* ci(docker-release): Build & push docker on release
+
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+* docs: Include docker command for ghcr.io image
+
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+* refactor: Update workflow name
+
+Co-Authored-by: Colin Seymour <colin@github.com>
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+* ci: Trigger on release instead of tag push
+
+Co-Authored-by: Colin Seymour <colin@github.com>
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+* ci: Use docker/metadata-action
+
+Co-Authored-by: Colin Seymour <colin@github.com>
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+* ci: Do not setup QEMU
+
+Signed-off-by: AlexNg <contact@ngjx.org>
+
+---------
+
+Signed-off-by: AlexNg <contact@ngjx.org>
+Co-authored-by: Colin Seymour <colin@github.com>
